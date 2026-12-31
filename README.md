@@ -133,3 +133,15 @@ It also demonstrates how SQL can transform raw e-commerce data into useful infor
 **Database:** MySQL
 
 **Author:** Nithya
+
+
+## Project Visualizations
+
+### Order Status Analysis
+![Order Status Analysis](visuals/order_status_analysis.png)
+
+### Top 5 Customers
+![Top 5 Customers](visuals/top_5_customers.png)
+
+### Key Business Metrics
+![Key Business Metrics](visuals/key_business_metrics.png)
